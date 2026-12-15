@@ -81,3 +81,79 @@ body.loading {
     padding: 20px;
   }
 }
+
+// -----------------------------------------------------------------------------
+// TheClick
+// -----------------------------------------------------------------------------
+.player {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  h1 {
+    font-size: 2rem;
+    margin: 0 0 6px;
+  }
+
+  .status,
+  .sync-infos {
+    font-size: 1.3rem;
+    color: var(--sw-light-font-color);
+    margin: 0;
+  }
+
+  .beats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .beat {
+    flex: 1 0 60px;
+    height: 120px;
+    line-height: 120px;
+    text-align: center;
+    font-size: 3rem;
+    background-color: var(--sw-light-background-color);
+    border-radius: 6px;
+
+    &.accent {
+      border: 2px solid var(--sw-lighter-background-color);
+    }
+
+    &.active {
+      background-color: #4caf50;
+    }
+
+    &.accent.active {
+      background-color: #f5a623;
+    }
+  }
+
+  .controls label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+    font-size: 1.3rem;
+  }
+}
+
+.controller {
+  label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 1.3rem;
+
+    & > span {
+      width: 200px;
+    }
+  }
+
+  .hint {
+    font-size: 1.2rem;
+    color: var(--sw-light-font-color);
+  }
+}

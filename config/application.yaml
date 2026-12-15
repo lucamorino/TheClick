@@ -4,5 +4,7 @@ clients:
   player:
     runtime: browser
     default: true
+  controller:
+    runtime: browser
   metronome:
     runtime: node
