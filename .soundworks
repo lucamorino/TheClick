@@ -1,0 +1,7 @@
+{
+  "configFormat": "yaml",
+  "name": "TheClick",
+  "createVersion": "6.1.1",
+  "template": "js",
+  "templatePackage": "@soundworks/create"
+}

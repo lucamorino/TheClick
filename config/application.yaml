@@ -1,0 +1,8 @@
+name: TheClick
+author: ""
+clients:
+  player:
+    runtime: browser
+    default: true
+  metronome:
+    runtime: node
